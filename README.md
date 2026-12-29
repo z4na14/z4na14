@@ -22,5 +22,5 @@
 
 Find me too on:
 
-[![Gitea](https://img.shields.io/badge/Gitea-6eaa5b?logo=gitea&logoColor=fff)](https://git.z4na14.dev/z4na14)
-[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?logo=telegram&logoColor=white)](https://t.me/z4na14)
+[![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=fff)](https://git.z4na14.dev/z4na14)
+[![Matrix](https://img.shields.io/badge/Matrix-000?logo=matrix&logoColor=fff)](https://matrix.to/#/@z4na14:unredacted.org)
